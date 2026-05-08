@@ -12,3 +12,4 @@ handler.setFormatter(formatter)
 logger.addHandler(handler)
 
 logger.setLevel(logging.INFO)
+ 

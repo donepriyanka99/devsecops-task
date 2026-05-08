@@ -17,3 +17,4 @@ USER appuser
 EXPOSE 8000
 
 CMD ["sh", "scripts/start.sh"]
+ 

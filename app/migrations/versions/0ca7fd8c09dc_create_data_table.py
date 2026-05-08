@@ -37,3 +37,4 @@ def downgrade() -> None:
     op.drop_index(op.f('ix_data_id'), table_name='data')
     op.drop_table('data')
     # ### end Alembic commands ###
+ 
